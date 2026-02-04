@@ -51,7 +51,7 @@ The goal is to build a transparent technical portfolio demonstrating my skills i
 
 ## 📫 Connect With Me
 
-- LinkedIn: *(add link)*
+- LinkedIn: *https://www.linkedin.com/in/muhamadnrafikasha*
 - Email: *mn.rafikasha.career@gmail.com*
 
 ---
