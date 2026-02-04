@@ -23,11 +23,12 @@ This GitHub profile is dedicated to showcasing mini-projects built with self-gen
 **Programming & Modelling**
 - Python (NumPy, Pandas, SciPy)
 - PyTorch, scikit-learn
-- Gurobi / OR-Tools / PuLP
+- R Studio
+- Gurobi / OR-Tools / PuLP / Xpress
 - CVXPY
 
 **Data & Visualisation**
-- Matplotlib, Seaborn, Plotly
+- Matplotlib, Seaborn, Plotly, Folium, NetworkX
 
 **Tools**
 - Git & GitHub
